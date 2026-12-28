@@ -1,0 +1,212 @@
+<!doctype html>
+<!--
+Idea: head west, rest. The opening is one day in the coulee that ends in bed. Then the page answers what a guest asks: which beds, how far things are, what is on, how to book
+Motion verb: dim
+Signature moment: one frame and one headline never move while evening climbs the screen from the ground up. Lake, dam, low sun, then the lamp in the room, where only the word "Rest." is still lit. Three swipes
+Material: the light in their own photos. Each hour is one flat color taken from its photo, with the photo standing crisp on it at its real size
+Fonts: Corben (soft and heavy, like a pillow and like motel lettering), Gantari for text
+Palette: day blue, dam blue, evening brown, lamp brown, room, then lake gold for the next morning, night blue, lights out, and one lamp, oklch(.86 .13 82)
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trail West Motel | Head west. Rest. | Grand Coulee, WA</title>
+<meta name="description" content="A clean, friendly motel in the heart of Grand Coulee, Washington. A mile from Banks Lake, minutes from Grand Coulee Dam. 24 renovated rooms. Call (509) 633-3155.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#3a6dab">
+<link rel="canonical" href="https://foresight-productions.github.io/fp-demo-trailwest/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Trail West Motel">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://foresight-productions.github.io/fp-demo-trailwest/">
+<meta property="og:title" content="Trail West Motel | Head west. Rest.">
+<meta property="og:description" content="A clean, friendly motel in the heart of Grand Coulee, Washington. A mile from Banks Lake, minutes from the dam.">
+<meta property="og:image" content="https://foresight-productions.github.io/fp-demo-trailwest/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The words Head west. Rest. over a rider on the shore road beside Banks Lake">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Trail West Motel | Head west. Rest.">
+<meta name="twitter:description" content="A clean, friendly motel in the heart of Grand Coulee, Washington.">
+<meta name="twitter:image" content="https://foresight-productions.github.io/fp-demo-trailwest/assets/og.jpg">
+<link rel="icon" type="image/png" href="assets/icon.png"><link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Corben:wght@700&family=Gantari:wght@400;600&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Motel","name":"Trail West Motel","slogan":"Head west. Rest.","telephone":"+1-509-633-3155","email":"trailwestmotel@gmail.com","address":{"@type":"PostalAddress","streetAddress":"108 Spokane Way","addressLocality":"Grand Coulee","addressRegion":"WA","postalCode":"99133","addressCountry":"US"},"numberOfRooms":24,"checkinTime":"15:00","checkoutTime":"11:00","sameAs":["https://www.facebook.com/trailwestmotel/"]}
+</script>
+<script>document.documentElement.className=matchMedia('(prefers-reduced-motion:reduce)').matches?'js':'js cine'</script>
+<style>
+@font-face{font-family:"Corben Fallback";src:local("Cooper Black"),local("Georgia Bold"),local("Georgia-Bold");size-adjust:118%;ascent-override:95%;descent-override:30%;line-gap-override:0%}
+:root{--day:oklch(.975 .008 240);--ink:oklch(.24 .05 265);--gold:oklch(.8 .125 78);--dusk:oklch(.215 .06 268);--room:oklch(.175 .02 60);--out:oklch(.125 .012 60);--lamp:oklch(.86 .13 82);--soft:oklch(.9 .02 85);
+--big:Corben,"Corben Fallback",Georgia,serif;--txt:Gantari,Arial,sans-serif;--gut:clamp(1.25rem,4.3vw,4.4rem);--nav:72px;--hzv:60svh;--calm:cubic-bezier(.3,.7,.2,1)}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip;background:var(--out)}
+body{font:400 1.13rem/1.5 var(--txt);background:var(--out);color:var(--day);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body.lock{overflow:hidden}
+img{display:block;max-width:100%;height:auto}a{color:inherit}ul,ol{list-style:none;padding:0}
+h1,h2,.big{font:700 1rem/1.04 var(--big);letter-spacing:-.022em}
+.sec[id]{scroll-margin-top:28px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.skip{position:absolute;left:1rem;top:-6rem;z-index:99;background:var(--day);color:var(--ink);padding:.8rem 1.2rem}.skip:focus{top:1rem}
+.pad{padding-inline:var(--gut)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:.3rem 1.5rem;border:0;border-radius:27px;background:var(--lamp);color:var(--ink);font:600 1.1rem/1.2 var(--txt);text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .5s var(--calm),color .5s var(--calm)}
+.btn:hover,.btn:focus-visible{background:var(--ink);color:var(--lamp)}
+.tx{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:.25em;text-decoration-thickness:1.5px;transition:color .4s}.tx:hover{color:var(--lamp)}
+
+#nav{position:fixed;inset:0 0 auto;z-index:50;height:var(--nav);padding-inline:var(--gut);display:flex;align-items:center;justify-content:space-between;color:var(--day);transition:color .3s}
+#nav[data-f=near]{background:var(--gold);color:var(--ink)}#nav[data-f=when]{background:var(--dusk)}#nav[data-f=rooms]{background:var(--room);color:var(--soft)}#nav[data-f=book]{background:var(--out);color:var(--soft)}#nav[data-k="1"]{color:var(--ink)}
+html:not(.js) #nav{position:absolute}
+.brand{font:700 1.42rem/1 var(--big);letter-spacing:-.02em;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;position:relative;z-index:2}
+.nav-links{display:flex;gap:clamp(1.1rem,2.2vw,2.1rem);align-items:center}.nav-links a{font-weight:600;font-size:1.04rem;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.nav-links a:hover{text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:2px}
+.nav-toggle{display:none;width:48px;height:48px;margin-right:-10px;background:none;border:0;color:inherit;cursor:pointer;position:relative;z-index:2}
+.nav-toggle i{position:absolute;left:12px;right:12px;height:2.5px;border-radius:2px;background:currentColor;transition:transform .3s var(--calm)}.nav-toggle i:first-child{top:18px}.nav-toggle i:last-child{top:27px}
+.nav-toggle[aria-expanded=true] i:first-child{transform:translateY(4.5px) rotate(45deg)}.nav-toggle[aria-expanded=true] i:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+
+/* one horizon. Every hour is hung on it, so when evening climbs the screen nothing jumps but the light.
+   These are the phone rules; a wider screen gets its own frame further down */
+.scene{position:relative}.pin{position:relative}
+.hour{--k:var(--kp);--nb:var(--top);--hz:var(--hp);--ph:calc(var(--pw)*var(--ar));--py:calc(var(--hzv) - var(--hz)*var(--ph));position:relative;height:100svh}
+.win,.in{position:absolute;inset:0;overflow:clip}
+.in{color:var(--day);background:linear-gradient(var(--top) calc(var(--py) + 60px),var(--gr) calc(var(--py) + var(--ph) - 2px))}.in.k{color:var(--ink)}
+.pic{position:absolute;top:var(--py);height:var(--ph);width:var(--pw);-webkit-mask:linear-gradient(transparent,black calc(var(--hz)*38%));mask:linear-gradient(transparent,black calc(var(--hz)*38%))}.pic img{width:100%;height:100%;max-width:none}
+.head{position:absolute;left:var(--gut);top:calc(var(--nav) + 1.6svh);font-size:min(var(--fs)*1vw,19svh)}.head span{white-space:nowrap}
+.cap{position:absolute;bottom:6.5svh;width:min(24.5rem,23vw);color:var(--day)}.r .cap{left:var(--gut)}.l .cap{right:var(--gut)}
+.cap b{display:block;font:700 clamp(1.25rem,1.86vw,1.9rem)/1.12 var(--big);letter-spacing:-.015em;margin-bottom:.5rem}.cap p{line-height:1.42;text-wrap:balance}/* the one light that stays on */.lit{position:absolute;z-index:3;left:var(--gut);top:calc(93.5svh - 54px)}#top .cap{bottom:calc(6.5svh + 54px + 1.2rem)}
+.dk{position:absolute;inset:0;background:oklch(.16 .06 268);opacity:0;pointer-events:none}
+.cine .pin{position:sticky;top:0;height:100svh;overflow:clip}.cine .scene{height:calc(100svh + var(--n)*84svh)}
+.lamp .head span{visibility:hidden}.lamp .head span:last-child{visibility:visible;color:var(--lamp)}html:not(.cine) .lamp .head span:last-child{visibility:visible!important}
+.cine .hour{position:absolute;inset:0;will-change:transform}.cine .hour+.hour{transform:translateY(100%)}.cine .hour+.hour .in{transform:translateY(-100%);will-change:transform}
+.cine .hour+.hour::before{content:"";position:absolute;inset:auto 0 calc(100% - 1px);height:46svh;background:linear-gradient(oklch(.16 .06 268/0),oklch(.16 .06 268/.2) 45%,oklch(.16 .06 268/.72));opacity:var(--s,0)}
+html:not(.cine) .hour+.hour .head{visibility:hidden}html:not(.cine) .hour.keep .head{visibility:visible}
+
+/* the rooms, still in lamplight */
+.sec h2{font-size:clamp(2.6rem,6.2vw,5.8rem);text-wrap:balance}.sec{padding-block:clamp(3.4rem,6.5vw,6.2rem)}
+#rooms{background:var(--room);color:var(--soft)}
+#rooms .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:.9rem 3rem}#rooms .top p{max-width:29rem}
+.beds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.7rem,1.6vw,1.6rem);margin-top:clamp(1.6rem,3vw,2.8rem)}.beds img{width:100%;aspect-ratio:5/4;object-fit:cover}figcaption{margin-top:.5rem;font-weight:600}
+.pick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(.7rem,1.6vw,1.6rem);margin-top:clamp(1.6rem,3vw,2.8rem)}.pick a{display:flex;flex-direction:column;justify-content:space-between;gap:.5rem;min-height:9rem;padding:1rem 1.1rem 1.1rem;background:oklch(.27 .035 62);text-decoration:none;font:700 clamp(1.35rem,2vw,1.9rem)/1.12 var(--big);letter-spacing:-.015em;color:var(--lamp);transition:background .4s var(--calm),color .4s var(--calm)}.pick a span{font:600 1.05rem/1.2 var(--txt);letter-spacing:0;color:var(--soft);text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:1.5px;transition:color .4s}.pick a:hover{background:var(--lamp);color:var(--ink)}.pick a:hover span{color:var(--ink)}
+.haves{columns:2;column-gap:clamp(1.2rem,5vw,5rem);margin-top:clamp(1.8rem,3.4vw,3rem)}.haves li{break-inside:avoid;padding-block:.42rem}.haves b{color:var(--lamp);font-weight:600}
+
+/* lake gold, the next morning */
+#near{background:var(--gold);color:var(--ink)}.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(1.8rem,5vw,5rem);align-items:center}
+.how figure{margin:calc(-1*clamp(3.4rem,6.5vw,6.2rem)) 0 calc(-1*clamp(3.4rem,6.5vw,6.2rem)) calc(-1*var(--gut));align-self:stretch}.how img{width:100%;height:100%;min-height:100%;object-fit:cover;object-position:62% 50%}
+.far{margin-top:clamp(1.2rem,2.4vw,2.2rem)}.far li{display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr);gap:.2rem 1.4rem;align-items:baseline;padding-block:.7rem;border-top:2px solid color-mix(in oklch,var(--ink) 80%,var(--gold))}.far li:last-child{padding-bottom:0}.far b{font:700 clamp(1.4rem,2.2vw,2.1rem)/1.1 var(--big);letter-spacing:-.02em;white-space:nowrap}#near .far b{font-size:clamp(1.13rem,1.9vw,1.9rem)}
+
+/* night: the show and the calendar */
+#show{background:var(--dusk);display:grid;grid-template-columns:min(600px,41.6vw) minmax(0,1fr);gap:clamp(1.4rem,3vw,2.4rem) clamp(2rem,5vw,5rem);align-items:center}#show h2{grid-column:1/-1}#show img{width:100%}
+.on li{display:grid;grid-template-columns:8.6rem minmax(0,1fr);gap:.2rem 1rem;align-items:baseline;padding-block:.72rem;border-bottom:1px solid oklch(.45 .07 266)}.on b{font:700 1.3rem/1.2 var(--big);letter-spacing:-.015em;color:var(--lamp)}
+
+/* lights out */
+#book{background:var(--out);color:var(--soft)}#book .no{display:inline-block;font:700 clamp(2.4rem,7.4vw,7.6rem)/1.05 var(--big);letter-spacing:-.03em;color:var(--lamp);text-decoration:none;white-space:nowrap;padding-block:.3rem}#book .no:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.2em}
+.bg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:2rem clamp(2rem,7vw,8rem);margin-top:clamp(1.4rem,3vw,2.6rem)}
+dl{display:grid;gap:.95rem;align-content:start}dt{font-weight:600;color:var(--lamp)}dd{max-width:34rem}
+form{display:grid;gap:1.1rem;align-content:start;scroll-margin-top:calc(var(--nav) + 1.4rem)}form label{display:grid;gap:.35rem;font-weight:600;align-content:start}
+form input,textarea{font:400 1.1rem/1.3 var(--txt);color:var(--soft);background:oklch(.215 .018 60);border:1.5px solid oklch(.56 .04 70);border-radius:6px;min-height:54px;padding:.6rem .85rem;width:100%;color-scheme:dark}textarea{min-height:118px;resize:vertical}
+form .btn{justify-self:start}form .btn:hover,form .btn:focus-visible{background:var(--soft);color:var(--ink)}.note{font-weight:600;color:var(--lamp)}
+.bar{display:none}
+footer{background:var(--out);color:oklch(.78 .02 80);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.3rem 2rem;padding-block:1.3rem}
+
+@media(max-width:1200px) and (min-aspect-ratio:1/1){.cap b{font-size:1.35rem}.cap{font-size:1.02rem}}
+/* a tall screen: the headline stacks in the sky, the picture runs edge to edge, the words sit on the ground */
+@media(max-aspect-ratio:1/1){
+:root{--hzv:47svh}
+.hour{--hz:var(--hp);--pw:max(calc(var(--w)*var(--z,.92)*var(--sm,1)*1px),100vw);--gd:max(23svh,190px)}
+.pic,.r .pic,.l .pic{right:auto;left:clamp(100vw - var(--pw),50vw - var(--fx)*var(--pw),0px)}
+.head{font-size:min(var(--ft)*1vw,9.6svh);line-height:.98!important;top:calc(var(--nav) + 1svh)}.head span{display:block}
+.cap,.r .cap,.l .cap{inset:auto 0 0;width:auto;height:var(--gd);padding:1rem var(--gut) 1.1rem;background:var(--gr);color:var(--day);font-size:1.06rem;display:flex;flex-direction:column;justify-content:center}.cap b{font-size:1.45rem;margin-bottom:.3rem}.lit{top:calc(100svh - 54px - 1.1rem);right:var(--gut)}#top .cap{bottom:0;padding-bottom:calc(54px + 1.9rem);justify-content:flex-end}#top .hour{--gd:max(24svh,206px)}
+.lamp{--py:calc(var(--nav) + 2.2svh + 2.94*min(var(--ft)*1vw,9.6svh))}.lamp .pic{-webkit-mask:none;mask:none}.lamp .pic{top:var(--py)}
+.how,.bg,#show{grid-template-columns:minmax(0,1fr)}#show{gap:1.2rem}#show img{width:min(100%,600px)}
+.how{gap:1.6rem}.how figure{margin:calc(-1*clamp(3.4rem,6.5vw,6.2rem)) calc(-1*var(--gut)) 0}.how img{height:min(52vw,42svh);min-height:0}
+.beds{grid-template-columns:1fr 1fr}.pick{grid-template-columns:1fr 1fr;gap:.7rem}.pick a{min-height:6.4rem}
+}
+/* anything wider than a phone: one flat field, and on it one crisp frame. The frame, the horizon in it and the headline
+   are the same for every hour in a scene, and a photo is never drawn past its real pixels until 1920 */
+@media(min-aspect-ratio:1/1),(min-width:600px){
+.scene{--up:303;--dn:351}
+.hour{--k:var(--kw);--nb:var(--fd);--u:max(min(1px,.0694vw),.0521vw);--fz:min(var(--fs)*1vw,19svh);--tf:calc(var(--nav) + 2.8svh + 1.04*var(--fz));
+--fh:min((var(--up) + var(--dn))*var(--u),100svh - var(--tf));--fy:calc(100svh - var(--fh));--hy:calc(var(--up)*var(--u) - .6*((var(--up) + var(--dn))*var(--u) - var(--fh)))}
+.hour .in,.hour .in.k{background:var(--fd);color:var(--cw)}
+.hour .pic{top:var(--fy);height:var(--fh);width:calc(var(--w)*var(--u));overflow:clip;-webkit-mask:none;mask:none}.r .pic{left:auto;right:0}.l .pic{right:auto;left:0}
+.pic img{position:absolute;left:0;top:calc(var(--hy) - var(--hd)*var(--ar)*var(--w)*var(--u));height:auto}
+.hour .cap{width:calc(100vw - var(--w)*var(--u) - var(--gut) - 2rem);color:inherit;font-size:clamp(1rem,1.4vw,1.35rem)}.cap p{max-width:27rem}.cap b{font-size:clamp(1.25rem,2.5vw,3rem);line-height:1.06;margin-bottom:.7rem}
+.l .cap{right:auto;left:calc(var(--w)*var(--u) + clamp(1.5rem,3.4vw,4rem))}.nar .cap b{font-size:clamp(1.5rem,4.4vw,5.2rem)}
+html:not(.cine) .hour+.hour:not(.keep){--fy:0px;height:var(--fh)}
+}
+/* a tablet held upright: headline, then the frame, then the words, all on the one field */
+@media(max-aspect-ratio:1/1) and (min-width:600px){
+.hour{--u:.1vw;--fz:min(var(--ft)*1vw,9.6svh);--tf:calc(var(--nav) + 2.4svh + 2.94*var(--fz));--fh:min((var(--up) + var(--dn))*var(--u),100svh - var(--tf) - var(--gd));--fy:var(--tf)}
+.hour .cap,.l .cap{width:auto;left:0;background:none;font-size:1.2rem}.cap p{max-width:none}.hour .cap b,.nar .cap b{font-size:2rem;margin-bottom:.35rem}
+.nar .pic{width:min(var(--w)*1px,100vw)}.nar .pic img{top:calc(var(--hy) - var(--hd)*var(--ar)*min(var(--w)*1px,100vw))}
+html:not(.cine) .hour+.hour:not(.keep){height:calc(var(--fh) + var(--gd))}
+}
+@media(max-aspect-ratio:1/1) and (max-width:599px) and (max-height:740px){:root{--hzv:52svh;--sm:.8}.head{font-size:min(var(--ft)*1vw,8.6svh)}}
+@media(max-width:599px){.haves{font-size:1.04rem;line-height:1.35}.far li{grid-template-columns:7.4rem minmax(0,1fr);padding-block:.62rem}.far b{font-size:1.13rem;white-space:normal}#near .far b{white-space:normal}.far p{font-size:1.06rem;line-height:1.38}.on li{grid-template-columns:7rem minmax(0,1fr)}.on b{font-size:1.12rem}#book .no{font-size:10.7vw}}
+@media(max-width:768px){:root{--nav:64px}.nav-toggle{display:block}
+#nav .nav-links{display:none}#nav .nav-links.open{display:flex;position:fixed;inset:0;height:100dvh;flex-direction:column;align-items:flex-start;justify-content:center;gap:.2rem;padding-inline:var(--gut);background:var(--dusk);color:var(--day);overflow:auto}#nav:has(.open){color:var(--day)}
+.bar{position:fixed;z-index:40;left:0;right:0;bottom:0;display:grid;grid-template-columns:1.35fr 1fr;padding-bottom:env(safe-area-inset-bottom);background:var(--dusk);transition:transform .4s var(--calm),visibility .4s}.bar a{display:flex;align-items:center;justify-content:center;min-height:58px;font-weight:600;font-size:1.1rem;text-decoration:none;color:var(--day);white-space:nowrap}.bar a:first-child{background:var(--lamp);color:var(--ink)}.bar :focus-visible{outline-offset:-5px}.bar.off{transform:translateY(110%);visibility:hidden}
+.nav-links.open a{font:700 min(9.5vw,7svh)/1.2 var(--big);letter-spacing:-.02em;min-height:56px}}
+@media(max-height:520px) and (min-aspect-ratio:1/1){:root{--nav:52px}.cap p{font-size:.95rem;line-height:1.3}.cap b{font-size:1.1rem;margin-bottom:.2rem}.lit{min-height:44px;top:calc(97svh - 44px)}#top .cap{bottom:calc(3svh + 54px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#rooms">Skip to rooms</a>
+<nav id="nav" aria-label="Main"><a class="brand" href="#top">Trail West Motel</a>
+<div class="nav-links" id="links"><a href="#rooms">Rooms</a><a href="#near">How far</a><a href="#show">What is on</a><a href="#book">Book</a><a href="tel:+15096333155">(509) 633-3155</a></div>
+<button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button></nav>
+<main>
+<section class="scene" id="top" style="--n:3;--fs:9.2;--ft:18.4"><div class="pin">
+<div class="hour r" style="--w:1000;--ar:0.6660;--hd:0.455;--hp:0.455;--top:#3a6dab;--bot:#020c10;--fx:0.47;--gr:#10191f;--fd:#3a6dab;--cw:var(--day);--kw:0;--kp:0"><div class="win"><div class="in"><div class="pic"><img src="assets/lake.webp" srcset="assets/lake-760.avif 760w, assets/lake.avif 1000w" sizes="(max-aspect-ratio:1/1) and (max-width:599px) max(100vw, 920px), (max-aspect-ratio:1/1) 100vw, max(52.1vw, min(1000px, 69.4vw))" width="1000" height="666" fetchpriority="high" alt="A rider on a yellow recumbent trike heads down the shore road beside Banks Lake, under Steamboat Rock and white clouds"></div><h1 class="head"><span>Head</span> <span>west.</span> <span>Rest.</span></h1><div class="cap"><p>A clean, friendly motel in the heart of Grand Coulee, Washington. Banks Lake is a mile away, all 26 miles of it.</p></div><div class="dk"></div></div></div></div>
+<div class="hour r" style="--w:1000;--ar:0.6630;--hd:0.47;--hp:0.39;--top:#155281;--bot:#9b8f84;--fx:0.5;--gr:#33291c;--fd:#155281;--cw:var(--day);--kw:0;--kp:0"><div class="win"><div class="in"><div class="pic"><img src="assets/dam.webp" srcset="assets/dam-760.avif 760w, assets/dam.avif 1000w" sizes="(max-aspect-ratio:1/1) and (max-width:599px) max(100vw, 920px), (max-aspect-ratio:1/1) 100vw, max(52.1vw, min(1000px, 69.4vw))" width="1000" height="663" loading="lazy" alt="White water pouring down the whole face of Grand Coulee Dam under a deep blue sky"></div><p class="head big" aria-hidden="true"><span>Head</span> <span>west.</span> <span>Rest.</span></p><div class="cap"><b>Grand Coulee Dam</b><p>Minutes from your room, with a visitor center, tours and several overlooks.</p></div><div class="dk"></div></div></div></div>
+<div class="hour r" style="--w:1000;--ar:0.7460;--hd:0.487;--hp:0.487;--off:-5.6vw;--top:#a3b7d5;--bot:#613616;--fx:0.63;--gr:#3a200f;--fd:#57310f;--cw:var(--day);--kw:0;--kp:1"><div class="win"><div class="in k"><div class="pic"><img src="assets/shore.webp" srcset="assets/shore-760.avif 760w, assets/shore.avif 1000w" sizes="(max-aspect-ratio:1/1) and (max-width:599px) max(100vw, 920px), (max-aspect-ratio:1/1) 100vw, max(52.1vw, min(1000px, 69.4vw))" width="1000" height="746" loading="lazy" alt="Low gold light on a tree trunk and a green pedal boat pulled up at the lakeshore"></div><p class="head big" aria-hidden="true"><span>Head</span> <span>west.</span> <span>Rest.</span></p><div class="cap"><b>Bring the boat</b><p>Reserved boat parking and power hookups for fishermen, right at the motel.</p></div><div class="dk"></div></div></div></div>
+<div class="hour r nar keep lamp" style="--w:760;--ar:0.8684;--hd:0.46;--hp:0.42;--top:var(--room);--fx:0.62;--z:0.92;--gr:var(--room);--fd:#3b2b1b;--cw:var(--soft);--kw:0;--kp:0"><div class="win"><div class="in"><div class="pic"><img src="assets/room.webp" srcset="assets/room.avif 760w" sizes="(max-aspect-ratio:1/1) and (max-width:599px) max(100vw, 699px), (max-aspect-ratio:1/1) 760px, max(39.6vw, min(760px, 52.7vw))" width="760" height="660" loading="lazy" alt="Three made beds with gray quilts, a bedside lamp lit and a pillow that says Lovin life at the lake"></div><p class="head big" aria-hidden="true"><span>Head</span> <span>west.</span> <span>Rest.</span></p><div class="cap"><b>Yours from 3&nbsp;pm</b><p>24 rooms, newly renovated, all non-smoking. Check out by 11 am.</p></div><div class="dk"></div></div></div></div>
+<a class="btn lit" href="tel:+15096333155">Call (509) 633-3155</a></div></section>
+
+<section id="rooms" class="pad sec" data-f="rooms"><div class="top"><h2>Pick your beds</h2><p>Every room has a coffee maker, a microwave, a refrigerator, free Wi-Fi and cable TV. The front desk quotes the price.</p></div>
+<div class="pick"><a href="#ask" data-m="Single queen, arriving ___, leaving ___.">Single queen <span>Ask for one</span></a><a href="#ask" data-m="Single king, arriving ___, leaving ___.">Single king <span>Ask for one</span></a><a href="#ask" data-m="Two queens, arriving ___, leaving ___.">Two queens <span>Ask for one</span></a><a href="#ask" data-m="Three queens, arriving ___, leaving ___.">Three queens <span>Ask for one</span></a></div>
+<div class="beds"><figure><img src="assets/one.webp" srcset="assets/one-700.avif 700w" sizes="(max-aspect-ratio:1/1) 46vw, 23vw" width="1030" height="823" loading="lazy" alt="One bed at the end of a quiet room, with a lamp, a microwave and a small refrigerator"><figcaption>One bed</figcaption></figure><figure><img src="assets/two.webp" srcset="assets/two-700.avif 700w" sizes="(max-aspect-ratio:1/1) 46vw, 23vw" width="1030" height="773" loading="lazy" alt="Two beds with white sheets and gray quilts, a lamp lit between them and a Welcome to the Lake sign on the wall"><figcaption>Two beds</figcaption></figure><figure><img src="assets/room.webp" srcset="assets/room.avif 760w" sizes="(max-aspect-ratio:1/1) 46vw, 23vw" width="760" height="660" loading="lazy" alt="Three beds in a row with a lamp lit beside them"><figcaption>Three beds</figcaption></figure><figure><img src="assets/pine.webp" srcset="assets/pine-700.avif 700w" sizes="(max-aspect-ratio:1/1) 46vw, 23vw" width="1030" height="773" loading="lazy" alt="A wide bed under a knotty pine ceiling, with a desk and a leather armchair"><figcaption>A pine ceiling to look up at</figcaption></figure></div>
+<ul class="haves"><li>Reserved boat parking</li><li>Power hookups for fishermen</li><li>Kitchen units available</li><li>Barbecue grills in the picnic area</li><li>Dog-friendly rooms, by phone only. Dogs cannot be left alone.</li><li>Outdoor pool in season. Call to ask if it is open.</li></ul></section>
+
+<section id="near" class="pad sec" data-f="near"><div class="how"><figure><img src="assets/fishing.webp" srcset="assets/fishing-700.avif 700w, assets/fishing.avif 1000w" sizes="(max-aspect-ratio:1/1) 100vw, 50vw" width="1000" height="666" loading="lazy" alt="Three people fishing from a bass boat on Banks Lake, with cottonwood leaves overhead and basalt cliffs behind"></figure>
+<div><h2>How far is it?</h2><ul class="far"><li><b>On foot</b><p>Main Street, City Hall and Safeway.</p></li><li><b>A mile</b><p>Banks Lake, for boating, camping and fishing.</p></li><li><b>Minutes</b><p>Grand Coulee Dam, with Lake Roosevelt behind it, known for trout and walleye.</p></li><li><b>Half an hour</b><p>Two golf courses, both inside that.</p></li><li><b>A day trip</b><p>Hike Northrup Canyon or Steamboat Rock. Go horseback riding.</p></li></ul></div></div></section>
+
+<section id="show" class="pad sec" data-f="when"><h2>Stay for the light&nbsp;show.</h2><img src="assets/laser.webp" srcset="assets/laser.avif 600w" sizes="(max-aspect-ratio:1/1) min(92vw, 600px), 41.6vw" width="600" height="450" loading="lazy" alt="Green laser shapes drawn across the dark face of the dam with beams fanning overhead">
+<ul class="on"><li><b>April</b><p>Triple Fish Challenge on Banks Lake</p></li><li><b>May</b><p>Colorama rodeo, parade and festival</p></li><li><b>All summer</b><p>Lasers on the face of the dam, nightly from Memorial Day weekend to September 30</p></li><li><b>July</b><p>Fireworks launched from the top of the dam</p></li><li><b>September</b><p>Run the Dam</p></li></ul></section>
+
+<section id="book" class="pad sec" data-f="book"><h2>Save me a bed</h2><a class="no" href="tel:+15096333155">(509) 633-3155</a><div class="bg"><dl>
+<div><dt>Front desk</dt><dd>7:30 am to 9 pm in summer, 8 am to 8 pm in winter. Or call <a class="tx" href="tel:+15096332741">(509) 633-2741</a></dd></div>
+<div><dt>Address</dt><dd><a class="tx" href="https://www.google.com/maps/search/?api=1&amp;query=108+Spokane+Way+Grand+Coulee+WA+99133">108 Spokane Way, Grand Coulee, WA 99133</a></dd></div>
+<div><dt>Email</dt><dd><a class="tx" href="mailto:trailwestmotel@gmail.com">trailwestmotel@gmail.com</a></dd></div>
+<div><dt>Rates</dt><dd>Summer, May 1 to September 30. Winter, October 1 to April 30. Call for a price.</dd></div>
+<div><dt>If plans change</dt><dd>24 hours&rsquo; notice most days, 72 hours on holiday and festival weekends, for no penalty.</dd></div></dl>
+<form id="ask" novalidate data-preview="This is a preview, so the form is not connected yet. Call (509) 633-3155."><label>Name<input name="name" autocomplete="name"></label><label>Phone or email<input name="contact" autocomplete="tel"></label><label>Your dates, your beds, and any boat or dog<textarea name="msg" rows="4"></textarea></label><button class="btn" type="submit">Send to the front desk</button><p class="note" role="status" hidden></p></form></div></section>
+</main>
+<div class="bar off"><a href="tel:+15096333155">Call (509) 633-3155</a><a href="#ask">Ask for a room</a></div>
+<footer class="pad"><span>Trail West Motel, Grand Coulee, Washington</span><a class="tx" href="https://www.facebook.com/trailwestmotel/">Facebook</a></footer>
+<script>
+(()=>{const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],cine=document.documentElement.classList.contains('cine');
+const n=$('#nav'),t=$('.nav-toggle'),l=$('.nav-links');const set=o=>{l.classList.toggle('open',o);document.body.classList.toggle('lock',o);t.setAttribute('aria-expanded',o);t.setAttribute('aria-label',o?'Close menu':'Open menu')};
+t.addEventListener('click',()=>set(!l.classList.contains('open')));l.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('open')){set(false);t.focus()}});matchMedia('(min-width:769px)').addEventListener('change',()=>set(false));
+$$('form[data-preview]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const n=$('.note',f);n.hidden=false;n.textContent=f.dataset.preview}));
+
+// evening climbs from the ground up. Each hour slides over the last while its picture is held still
+const scenes=$$('.scene').map(el=>({el,h:$$('.hour',el).map(h=>({h,i:$('.in',h),d:$('.dk',h)}))})),flats=$$('[data-f]');
+const paint=()=>{const v=innerHeight;let f='',k=0,g='';
+ for(const s of scenes){const r=s.el.getBoundingClientRect();if(r.bottom<0||r.top>v)continue;const p=cine?Math.min(1,Math.max(0,-r.top/(r.height-v)))*(s.h.length-1):0;let topmost=s.h[0];
+  s.h.forEach((x,i)=>{if(!cine||!i)return;let q=Math.min(1,Math.max(0,(p-(i-1)-.24)/.64));q=q*q*(3-2*q);const y=(1-q)*100;x.h.style.transform=`translate3d(0,${y}%,0)`;x.i.style.transform=`translate3d(0,${-y}%,0)`;x.h.style.setProperty('--s',Math.min(1,q*7));s.h[i-1].d.style.opacity=q*.5;s.h[i-1].h.style.visibility=q===1?'hidden':'';if(y/100*v<36)topmost=x});
+  if(!cine)topmost=s.h.find(x=>x.h.getBoundingClientRect().bottom>36)||topmost;
+  if(r.top<=36&&r.bottom>36){const c=getComputedStyle(topmost.i);k=+c.getPropertyValue('--k')||0;if(!cine||r.bottom<v-4)g=c.getPropertyValue('--nb')}}
+ for(const s of flats){const r=s.getBoundingClientRect();if(r.top<=36&&r.bottom>36)f=s.dataset.f}
+ if(n.style.background!==g&&n.g!==g){n.g=g;n.style.background=g}if(n.dataset.f!==f)n.dataset.f=f;if(n.dataset.k!==String(k))n.dataset.k=k};
+let q=0;const go=()=>{q=0;paint()};addEventListener('scroll',()=>{q||(q=requestAnimationFrame(go))},{passive:true});addEventListener('resize',paint);paint();
+
+// a bed picked above writes the first line of the form, unless someone has typed there
+const ta=$('textarea');let own='';$$('[data-m]').forEach(a=>a.addEventListener('click',()=>{if(!ta.value||ta.value===own)ta.value=own=a.dataset.m}));
+// the opening keeps its own call button lit; the bar takes over after it and steps aside for the last scene
+const cb=$('.bar'),op=$('#top'),bk=$('#book'),calls=()=>cb.classList.toggle('off',op.getBoundingClientRect().bottom>innerHeight*.9||bk.getBoundingClientRect().top<innerHeight*.75);addEventListener('scroll',calls,{passive:true});calls();
+})();
+</script>
+</body>
+</html>
